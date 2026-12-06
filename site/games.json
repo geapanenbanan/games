@@ -152,14 +152,14 @@
       "Webbläsare (mobil och dator)",
       "Android"
     ],
-    "version": "1.0",
-    "download": "https://github.com/geapanenbanan/games/releases/download/elpris-v1.0/Elpris-1.0.apk",
+    "version": "1.1",
+    "download": "https://github.com/geapanenbanan/games/releases/download/elpris-v1.1/Elpris-1.1.apk",
     "webPlay": "https://games.geapanenbanan.com/play/elpris/",
     "changes": [
-      "Första versionen: spotpriser per kvart för SE1–SE4 med elnät, skatt och moms",
-      "Kostnad för vardagssysslor nu, om 15 min, om 1 och 3 timmar och billigaste starttid",
-      "Maskintyper, 16 elbilar och egna sysslor",
-      "Jämförelse med eget dieselverk och effektavgift"
+      "Diagrammet går att svepa i sidled och visar morgondagens priser när de publicerats runt kl. 13",
+      "Laddbox 25 A, både 1-fas (5,8 kW) och 3-fas (17,3 kW)",
+      "47 elbilar, och laddtiden tar hänsyn till bilens maxeffekt vid AC-laddning",
+      "Åtgärdat: körkostnaden visades per 10 mil i stället för per mil"
     ]
   }
 ]
