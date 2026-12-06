@@ -137,5 +137,29 @@
       "Combo, sköldar, guldkub, tips och tre stjärnor per bana",
       "Dagens utmaning och sex teman att köpa för mynten"
     ]
+  },
+  {
+    "id": "elpris",
+    "title": "Vad kostar strömmen?",
+    "color": "#E8B400",
+    "tagline": "Se vad duschen, tvätten och elbilsladdningen kostar just nu, om en kvart eller när elen är som billigast.",
+    "description": [
+      "Hämtar dagens och morgondagens spotpriser per kvart för ditt elområde och räknar på totalpriset med elnät, energiskatt och moms. För varje syssla visas kostnaden nu, om 15 minuter, om en timme och om tre timmar, och när det är billigast att starta.",
+      "Välj vilka maskiner du har och vilken elbil du kör, eller skriv in egen förbrukning. Dessutom en kalkyl för när ett eget dieselverk skulle löna sig, med effektavgift."
+    ],
+    "status": "Klart att använda",
+    "platforms": [
+      "Webbläsare (mobil och dator)",
+      "Android"
+    ],
+    "version": "1.0",
+    "download": "https://github.com/geapanenbanan/games/releases/download/elpris-v1.0/Elpris-1.0.apk",
+    "webPlay": "https://games.geapanenbanan.com/play/elpris/",
+    "changes": [
+      "Första versionen: spotpriser per kvart för SE1–SE4 med elnät, skatt och moms",
+      "Kostnad för vardagssysslor nu, om 15 min, om 1 och 3 timmar och billigaste starttid",
+      "Maskintyper, 16 elbilar och egna sysslor",
+      "Jämförelse med eget dieselverk och effektavgift"
+    ]
   }
 ]
